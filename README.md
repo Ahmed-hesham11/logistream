@@ -41,6 +41,16 @@ silver  →  gold  →  backup_gold_table  →  load_gold_pg  →  check_rows
 
 The DAG is defined in [airflow/dags/logistream_batch.py](airflow/dags/logistream_batch.py).
 
+## Dashboards
+
+**Real-time streaming dashboard (Grafana):** live courier positions on a map, active couriers in 5-minute windows, courier capacity, delivery rate and orders by zone.
+
+![Real-time dashboard](docs/dashboard-realtime.png)
+
+**Gold historical dashboard (Grafana):** the Olist dataset for 12 to 20 November 2018, showing orders per day, orders by customer state, created vs assigned vs delivered per day, and active couriers per day.
+
+![Gold historical dashboard](docs/dashboard-gold-historical.png)
+
 ## Repository layout
 
 ```
