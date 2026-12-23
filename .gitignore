@@ -1,0 +1,9 @@
+.env
+data/raw/
+airflow/logs/
+__pycache__/
+*.pyc
+simulator/state.json
+simulator/state.json.old
+simulator/*.log
+airflow/WhatsApp Image*.jpeg

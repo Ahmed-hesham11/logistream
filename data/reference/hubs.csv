@@ -1,0 +1,637 @@
+﻿hub_id,city,state
+1,rio branco,AC
+2,manaus,AM
+3,arraial d'ajuda (porto seguro),BA
+4,bahia,BA
+5,barro alto,BA
+6,eunapolis,BA
+7,feira de santana,BA
+8,guanambi,BA
+9,ilheus,BA
+10,ipira,BA
+11,irece,BA
+12,lauro de freitas,BA
+13,porto seguro,BA
+14,salvador,BA
+15,caucaia,CE
+16,eusebio,CE
+17,fortaleza,CE
+18,juzeiro do norte,CE
+19,mucambo,CE
+20,pacatuba,CE
+21,varzea alegre,CE
+22,brasilia,DF
+23,brasilia df,DF
+24,gama,DF
+25,afonso claudio,ES
+26,cachoeiro de itapemirim,ES
+27,cariacica,ES
+28,cariacica / es,ES
+29,colatina,ES
+30,domingos martins,ES
+31,muqui,ES
+32,serra,ES
+33,viana,ES
+34,vila velha,ES
+35,vitoria,ES
+36,abadia de goias,GO
+37,anapolis,GO
+38,aparecida de goiania,GO
+39,formosa,GO
+40,goiania,GO
+41,jaragua,GO
+42,luziania,GO
+43,morrinhos,GO
+44,piracanjuba,GO
+45,rio verde,GO
+46,santa terezinha de goias,GO
+47,uruacu,GO
+48,sao luis,MA
+49,alfenas,MG
+50,andradas,MG
+51,araguari,MG
+52,araxa,MG
+53,arinos,MG
+54,baependi,MG
+55,barbacena,MG
+56,barbacena/ minas gerais,MG
+57,belo horizont,MG
+58,belo horizonte,MG
+59,betim,MG
+60,bonfinopolis de minas,MG
+61,borda da mata,MG
+62,camanducaia,MG
+63,campanha,MG
+64,campo do meio,MG
+65,caratinga,MG
+66,carmo da mata,MG
+67,carmo do cajuru,MG
+68,castro pires,MG
+69,cataguases,MG
+70,centro,MG
+71,claudio,MG
+72,congonhal,MG
+73,congonhas,MG
+74,conselheiro lafaiete,MG
+75,contagem,MG
+76,coronel fabriciano,MG
+77,divinopolis,MG
+78,divisa nova,MG
+79,dores de campos,MG
+80,extrema,MG
+81,formiga,MG
+82,fronteira,MG
+83,governador valadares,MG
+84,guanhaes,MG
+85,guiricema,MG
+86,ibia,MG
+87,ibirite,MG
+88,ilicinea,MG
+89,ipatinga,MG
+90,itabira,MG
+91,itau de minas,MG
+92,itauna,MG
+93,jacutinga,MG
+94,janauba,MG
+95,joao monlevade,MG
+96,joao pinheiro,MG
+97,juiz de fora,MG
+98,lagoa da prata,MG
+99,lagoa santa,MG
+100,lambari,MG
+101,mateus leme,MG
+102,minas gerais,MG
+103,montes claros,MG
+104,monte siao,MG
+105,muriae,MG
+106,nova lima,MG
+107,oliveira,MG
+108,ouro fino,MG
+109,ouro preto,MG
+110,passos,MG
+111,patos de minas,MG
+112,pedro leopoldo,MG
+113,pocos de caldas,MG
+114,ponte nova,MG
+115,pouso alegre,MG
+116,prados,MG
+117,ribeirao das neves,MG
+118,sabara,MG
+119,santa rita do sapucai,MG
+120,sao joao del rei,MG
+121,sete lagoas,MG
+122,timoteo,MG
+123,tiradentes,MG
+124,tres coracoes,MG
+125,uba,MG
+126,uberaba,MG
+127,uberlandia,MG
+128,varginha,MG
+129,vespasiano,MG
+130,vicosa,MG
+131,campo grande,MS
+132,coxim,MS
+133,cuiaba,MT
+134,jaciara,MT
+135,sinop,MT
+136,marechal candido rondon,PA
+137,campina grande,PB
+138,joao pessoa,PB
+139,mamanguape,PB
+140,sao bento,PB
+141,serra redonda,PB
+142,brejao,PE
+143,caruaru,PE
+144,recife,PE
+145,vitoria de santo antao,PE
+146,teresina,PI
+147,almirante tamandare,PR
+148,ampere,PR
+149,andira-pr,PR
+150,apucarana,PR
+151,arapongas,PR
+152,araucaria,PR
+153,bandeirantes,PR
+154,bocaiuva do sul,PR
+155,california,PR
+156,cambe,PR
+157,campo largo,PR
+158,campo magro,PR
+159,campo mourao,PR
+160,cascavael,PR
+161,cascavel,PR
+162,castro,PR
+163,cianorte,PR
+164,colombo,PR
+165,colorado,PR
+166,cornelio procopio,PR
+167,curitiba,PR
+168,entre rios do oeste,PR
+169,fazenda rio grande,PR
+170,floresta,PR
+171,formosa do oeste,PR
+172,foz do iguacu,PR
+173,francisco beltrao,PR
+174,guaira,PR
+175,guarapuava,PR
+176,guaratuba,PR
+177,imbituva,PR
+178,irati,PR
+179,itaipulandia,PR
+180,japira,PR
+181,jussara,PR
+182,loanda,PR
+183,londrina,PR
+184,mandaguacu,PR
+185,mandaguari,PR
+186,mandirituba,PR
+187,marechal candido rondon,PR
+188,marialva,PR
+189,maringa,PR
+190,medianeira,PR
+191,paincandu,PR
+192,palotina,PR
+193,parana,PR
+194,paranavai,PR
+195,pato bragado,PR
+196,pato branco,PR
+197,pinhais,PR
+198,pinhais/pr,PR
+199,pinhalao,PR
+200,pitanga,PR
+201,ponta grossa,PR
+202,rolandia,PR
+203,santa terezinha de itaipu,PR
+204,sao  jose dos pinhais,PR
+205,sao jose dos pinhais,PR
+206,sao jose dos pinhas,PR
+207,sarandi,PR
+208,teixeira soares,PR
+209,terra boa,PR
+210,toledo,PR
+211,umuarama,PR
+212,uniao da vitoria,PR
+213,vendas@creditparts.com.br,PR
+214,04482255,RJ
+215,angra dos reis,RJ
+216,angra dos reis rj,RJ
+217,aperibe,RJ
+218,armacao dos buzios,RJ
+219,barra mansa,RJ
+220,belford roxo,RJ
+221,bom jardim,RJ
+222,campos dos goytacazes,RJ
+223,duque de caxias,RJ
+224,itaborai,RJ
+225,macae,RJ
+226,mage,RJ
+227,marica,RJ
+228,mesquita,RJ
+229,nilopolis,RJ
+230,niteroi,RJ
+231,nova friburgo,RJ
+232,nova iguacu,RJ
+233,paracambi,RJ
+234,paraiba do sul,RJ
+235,petropolis,RJ
+236,queimados,RJ
+237,resende,RJ
+238,rio bonito,RJ
+239,rio de janeiro,RJ
+240,rio de janeiro / rio de janeiro,RJ
+241,rio de janeiro \rio de janeiro,RJ
+242,"rio de janeiro, rio de janeiro, brasil",RJ
+243,santo antonio de padua,RJ
+244,sao goncalo,RJ
+245,sao joao de meriti,RJ
+246,sao pedro da aldeia,RJ
+247,saquarema,RJ
+248,teresopolis,RJ
+249,tres rios,RJ
+250,vassouras,RJ
+251,volta redonda,RJ
+252,messias targino,RN
+253,natal,RN
+254,parnamirim,RN
+255,rio de janeiro,RN
+256,ji parana,RO
+257,porto velho,RO
+258,alvorada,RS
+259,arvorezinha,RS
+260,bage,RS
+261,bento goncalves,RS
+262,cachoeira do sul,RS
+263,cachoeirinha,RS
+264,campina das missoes,RS
+265,campo bom,RS
+266,canoas,RS
+267,carazinho,RS
+268,caxias do sul,RS
+269,condor,RS
+270,erechim,RS
+271,estancia velha,RS
+272,farroupilha,RS
+273,flores da cunha,RS
+274,horizontina,RS
+275,igrejinha,RS
+276,imbe,RS
+277,imigrante,RS
+278,ipe,RS
+279,ivoti,RS
+280,jacutinga,RS
+281,lajeado,RS
+282,montenegro,RS
+283,nova petropolis,RS
+284,novo hamburgo,RS
+285,"novo hamburgo, rio grande do sul, brasil",RS
+286,parai,RS
+287,paraiso do sul,RS
+288,pelotas,RS
+289,portao,RS
+290,porto alegre,RS
+291,rio grande,RS
+292,rolante,RS
+293,ronda alta,RS
+294,santa cruz do sul,RS
+295,santa maria,RS
+296,santa rosa,RS
+297,santo angelo,RS
+298,santo antonio da patrulha,RS
+299,sao leopoldo,RS
+300,sapiranga,RS
+301,soledade,RS
+302,torres,RS
+303,tres coroas,RS
+304,tres de maio,RS
+305,triunfo,RS
+306,uruguaiana,RS
+307,venancio aires,RS
+308,viamao,RS
+309,araquari,SC
+310,ararangua,SC
+311,balenario camboriu,SC
+312,balneario camboriu,SC
+313,barra velha,SC
+314,blumenau,SC
+315,bombinhas,SC
+316,braco do norte,SC
+317,brusque,SC
+318,cacador,SC
+319,camboriu,SC
+320,campos novos,SC
+321,canoinhas,SC
+322,chapeco,SC
+323,concordia,SC
+324,cordilheira alta,SC
+325,criciuma,SC
+326,curitibanos,SC
+327,floranopolis,SC
+328,florianopolis,SC
+329,garopaba,SC
+330,garuva,SC
+331,gaspar,SC
+332,icara,SC
+333,imbituba,SC
+334,indaial,SC
+335,itajai,SC
+336,itapema,SC
+337,jaguaruna,SC
+338,jaragua do sul,SC
+339,joinville,SC
+340,lages,SC
+341,lages - sc,SC
+342,laurentino,SC
+343,luiz alves,SC
+344,massaranduba,SC
+345,navegantes,SC
+346,nova trento,SC
+347,orleans,SC
+348,palhoca,SC
+349,paulo lopes,SC
+350,picarras,SC
+351,pinhalzinho,SC
+352,porto belo,SC
+353,presidente getulio,SC
+354,rio do oeste,SC
+355,rio do sul,SC
+356,rio negrinho,SC
+357,rodeio,SC
+358,santa catarina,SC
+359,santa cecilia,SC
+360,sao bento do sul,SC
+361,sao francisco do sul,SC
+362,sao jose,SC
+363,sao ludgero,SC
+364,sao miguel d'oeste,SC
+365,sao miguel do oeste,SC
+366,sombrio,SC
+367,taio,SC
+368,timbo,SC
+369,treze tilias,SC
+370,tubarao,SC
+371,videira,SC
+372,xanxere,SC
+373,xaxim,SC
+374,aracaju,SE
+375,neopolis,SE
+376,aguas claras df,SP
+377,alambari,SP
+378,alvares machado,SP
+379,americana,SP
+380,amparo,SP
+381,andradas,SP
+382,ao bernardo do campo,SP
+383,aparecida,SP
+384,aracatuba,SP
+385,araraquara,SP
+386,araras,SP
+387,artur nogueira,SP
+388,aruja,SP
+389,assis,SP
+390,atibaia,SP
+391,auriflama,SP
+392,auriflama/sp,SP
+393,avare,SP
+394,bady bassitt,SP
+395,bariri,SP
+396,barretos,SP
+397,barrinha,SP
+398,barueri,SP
+399,batatais,SP
+400,bauru,SP
+401,bebedouro,SP
+402,belo horizonte,SP
+403,bertioga,SP
+404,birigui,SP
+405,blumenau,SP
+406,bofete,SP
+407,boituva,SP
+408,bom jesus dos perdoes,SP
+409,botucatu,SP
+410,braganca paulista,SP
+411,brotas,SP
+412,buritama,SP
+413,cafelandia,SP
+414,caieiras,SP
+415,cajamar,SP
+416,campinas,SP
+417,campo limpo paulista,SP
+418,cananeia,SP
+419,capivari,SP
+420,carapicuiba,SP
+421,carapicuiba / sao paulo,SP
+422,catanduva,SP
+423,caxias do sul,SP
+424,cerqueira cesar,SP
+425,chapeco,SP
+426,clementina,SP
+427,conchal,SP
+428,cordeiropolis,SP
+429,cosmopolis,SP
+430,cotia,SP
+431,cravinhos,SP
+432,cruzeiro,SP
+433,curitiba,SP
+434,descalvado,SP
+435,diadema,SP
+436,dois corregos,SP
+437,dracena,SP
+438,echapora,SP
+439,embu das artes,SP
+440,embu guacu,SP
+441,engenheiro coelho,SP
+442,fernandopolis,SP
+443,fernando prestes,SP
+444,ferraz de  vasconcelos,SP
+445,ferraz de vasconcelos,SP
+446,florianopolis,SP
+447,franca,SP
+448,francisco morato,SP
+449,franco da rocha,SP
+450,garca,SP
+451,garulhos,SP
+452,goioere,SP
+453,guaimbe,SP
+454,guaira,SP
+455,guara,SP
+456,guaratingueta,SP
+457,guariba,SP
+458,guaruja,SP
+459,guarulhos,SP
+460,holambra,SP
+461,hortolandia,SP
+462,ibitinga,SP
+463,igaracu do tiete,SP
+464,indaiatuba,SP
+465,ipaussu,SP
+466,ipira,SP
+467,ipua,SP
+468,itajai,SP
+469,itajobi,SP
+470,itapecerica da serra,SP
+471,itapetininga,SP
+472,itapeva,SP
+473,itapevi,SP
+474,itaporanga,SP
+475,itapui,SP
+476,itaquaquecetuba,SP
+477,itatiba,SP
+478,itirapina,SP
+479,itu,SP
+480,jaboticabal,SP
+481,jacarei,SP
+482,jacarei / sao paulo,SP
+483,jaci,SP
+484,jaguariuna,SP
+485,jales,SP
+486,jambeiro,SP
+487,jarinu,SP
+488,jau,SP
+489,juiz de fora,SP
+490,jundiai,SP
+491,laguna,SP
+492,laranjal paulista,SP
+493,laranjeiras do sul,SP
+494,leme,SP
+495,lencois paulista,SP
+496,limeira,SP
+497,londrina,SP
+498,lorena,SP
+499,louveira,SP
+500,macatuba,SP
+501,mairinque,SP
+502,mairipora,SP
+503,marapoama,SP
+504,marechal candido rondon,SP
+505,marilia,SP
+506,maua,SP
+507,maua/sao paulo,SP
+508,miguelopolis,SP
+509,mineiros do tiete,SP
+510,mirandopolis,SP
+511,mirassol,SP
+512,mococa,SP
+513,mogi das cruses,SP
+514,mogi das cruzes,SP
+515,mogi das cruzes / sp,SP
+516,mogi guacu,SP
+517,mogi mirim,SP
+518,mombuca,SP
+519,monte alegre do sul,SP
+520,monte alto,SP
+521,monteiro lobato,SP
+522,nhandeara,SP
+523,nova odessa,SP
+524,novo horizonte,SP
+525,olimpia,SP
+526,orlandia,SP
+527,osasco,SP
+528,osvaldo cruz,SP
+529,ourinhos,SP
+530,palhoca,SP
+531,paulinia,SP
+532,pederneiras,SP
+533,pedregulho,SP
+534,pedreira,SP
+535,pedrinhas paulista,SP
+536,penapolis,SP
+537,pilar do sul,SP
+538,pinhais,SP
+539,pinhalzinho,SP
+540,piracicaba,SP
+541,pirassununga,SP
+542,pirituba,SP
+543,pitangueiras,SP
+544,poa,SP
+545,pompeia,SP
+546,porto alegre,SP
+547,porto ferreira,SP
+548,portoferreira,SP
+549,pradopolis,SP
+550,praia grande,SP
+551,presidente bernardes,SP
+552,presidente epitacio,SP
+553,presidente prudente,SP
+554,registro,SP
+555,ribeirao pires,SP
+556,ribeirao preto,SP
+557,ribeirao preto / sao paulo,SP
+558,ribeirao pretp,SP
+559,riberao preto,SP
+560,rio bonito,SP
+561,rio claro,SP
+562,rio das pedras,SP
+563,rio de janeiro,SP
+564,robeirao preto,SP
+565,salto,SP
+566,sando andre,SP
+567,santa barbara d oeste,SP
+568,santa barbara d'oeste,SP
+569,santa barbara d┬┤oeste,SP
+570,santa maria da serra,SP
+571,santana de parnaiba,SP
+572,santa rosa de viterbo,SP
+573,santo andre,SP
+574,santo andre/sao paulo,SP
+575,santo antonio de posse,SP
+576,santos,SP
+577,sao bernardo do campo,SP
+578,sao bernardo do capo,SP
+579,sao caetano do sul,SP
+580,sao carlos,SP
+581,sao joao da boa vista,SP
+582,sao joaquim da barra,SP
+583,sao jose do rio pardo,SP
+584,sao jose do rio pret,SP
+585,sao jose do rio preto,SP
+586,sao jose dos campos,SP
+587,sao jose dos pinhais,SP
+588,sao paluo,SP
+589,sao  paulo,SP
+590,sao paulo,SP
+591,sa╠âo paulo,SP
+592,sao paulop,SP
+593,sao paulo / sao paulo,SP
+594,sao paulo - sp,SP
+595,sao paulo sp,SP
+596,sao pauo,SP
+597,sao pedro,SP
+598,sao roque,SP
+599,sao sebastiao,SP
+600,sao sebastiao da grama/sp,SP
+601,sao vicente,SP
+602,sbc,SP
+603,sbc/sp,SP
+604,scao jose do rio pardo,SP
+605,serrana,SP
+606,serra negra,SP
+607,sertanopolis,SP
+608,s jose do rio preto,SP
+609,socorro,SP
+610,sorocaba,SP
+611,sp,SP
+612,sp / sp,SP
+613,sumare,SP
+614,suzano,SP
+615,tabao da serra,SP
+616,tabatinga,SP
+617,taboao da serra,SP
+618,tambau,SP
+619,tanabi,SP
+620,taruma,SP
+621,tatui,SP
+622,taubate,SP
+623,tiete,SP
+624,tocantins,SP
+625,tupa,SP
+626,ubatuba,SP
+627,valinhos,SP
+628,vargem grande do sul,SP
+629,vargem grande paulista,SP
+630,varzea paulista,SP
+631,vera cruz,SP
+632,vicente de carvalho,SP
+633,vila velha,SP
+634,volta redonda,SP
+635,votorantim,SP
+636,votuporanga,SP

@@ -1,0 +1,2 @@
+This is my host file.
+Learning HDFS with Docker.
